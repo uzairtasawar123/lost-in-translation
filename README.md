@@ -4,6 +4,8 @@ Does self-correction close the low-resource language gap in Text-to-SQL LLM agen
 
 A study of English against Roman Urdu on the Spider benchmark, with an agent that writes SQL, runs it and repairs its own errors. The model is Claude Sonnet 5.5 (`claude-sonnet-5-5`, effort `high`). The full plan is in `Lost in Translation - MLTA 2026 Project Proposal.pdf`.
 
+This repository is maintained by Uzair Tasawar ([uzairtasawar123](https://github.com/uzairtasawar123)). The original project is by Muhammad Safi Ullah Adam, at [SafiUllahAdam/lost-in-translation](https://github.com/SafiUllahAdam/lost-in-translation).
+
 ## Research objectives
 
 The project retains both of its research objectives. Neither replaces the other.
@@ -90,7 +92,7 @@ Each step has a spec, written before the code, and steps 01 to 12 have a noteboo
 ## Reproduce
 
 ```powershell
-git clone https://github.com/SafiUllahAdam/lost-in-translation.git
+git clone https://github.com/uzairtasawar123/lost-in-translation.git
 cd lost-in-translation
 conda env create -f environment.yml
 conda activate ai-agents
@@ -127,7 +129,7 @@ streamlit run app.py
 The page can also run on [Streamlit Community Cloud](https://share.streamlit.io), straight from this repository:
 
 1. Sign in with GitHub, click **Create app**, then **Yup, I have an app**.
-2. Fill in the repository `SafiUllahAdam/lost-in-translation`, the branch `main` and the main file path `app.py`.
+2. Fill in the repository `uzairtasawar123/lost-in-translation`, the branch `main` and the main file path `app.py`.
 3. Open **Advanced settings**, keep Python 3.12 and paste the secrets:
 
    ```toml
