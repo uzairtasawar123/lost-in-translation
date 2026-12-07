@@ -1,0 +1,14 @@
+# Look of the chat page. Secrets never go in this file: they live in .streamlit/secrets.toml, which git ignores
+[theme]
+base = "light"
+primaryColor = "#0f8a5f"
+backgroundColor = "#f5f7f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f1f19"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
